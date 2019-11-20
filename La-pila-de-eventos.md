@@ -1,3 +1,5 @@
+No tenderemos que aplicar la siguiente parte, ya que esto es como funciona node por dentro, pero es una de las grandes funcionalidades de node respecto a otros entornos.
+
 # El evento
 Un evento es el resultado de una petición al sistema, ésta puede ser, por ejemplo un GET del navegador, o una querry del cliente.  
 Los eventos están clasificados por tipos, y cada tipo tiene asignado un callback al que se le llamara cuando el evento sea tratado.
