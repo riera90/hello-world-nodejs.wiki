@@ -31,4 +31,5 @@ En node, lo recomendado es que los archivos de disponen de la siguiente manera.
 Esta manera de organizar un proyecto nos permite poder enlazar los diferentes ficheros más fácilmente, y es ampliamente usada por muchos frameworks por ejemplo, Django.
 
 ------
+
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/%C2%BFQue-es-nodeJS%3F) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos)
