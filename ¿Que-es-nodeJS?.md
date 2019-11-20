@@ -35,5 +35,5 @@ Node, como todo en la programación tiene una serie de ventajas y desventajas, v
 * **Cuidado con las bases de datos relacionales** mientras nodejs se maneja muy bien con las no relacionales, por ejemplo, mongoDB, con las bases de datos relacionales, no pasa lo mismo, hay veces que su comportamiento es algo impredecible
 
 ### referencias
-[nodeJS about](https://nodejs.org/en/about/)
+[nodeJS about](https://nodejs.org/en/about/)  
 [nodeJS en wikipedia](https://en.wikipedia.org/wiki/Nodejs)
