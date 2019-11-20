@@ -1,6 +1,6 @@
 El hello, world en node es bastante sencillo.
 
-```
+```javascript
 const http = require('http');
 
 const hostname = '127.0.0.1';
