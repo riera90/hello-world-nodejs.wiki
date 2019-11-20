@@ -21,6 +21,9 @@ server.listen(port, hostname, () => {
 $ xdg-open http://localhost:3000 && node hello_world.js
 ```
 
+# Referencias
+[getting started in node](https://nodejs.org/en/docs/guides/getting-started-guide/)  
+
 ------
 
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - seguir leyendo ->
