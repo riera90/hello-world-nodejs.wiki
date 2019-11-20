@@ -24,10 +24,10 @@ El bucle de asignación de eventos es llamado al final de la ejecución de cada 
 Node, como todo en la programación tiene una serie de ventajas y desventajas, veamos algunas de estas
 
 ### Ventajas
-* **es código abierto** se puede estudiar, modificar y redistribuir, si tienes un problema, siempre puedes mirar como esta echo.
-* **utiliza JavaScript** uno de los lenguajes más usados, a demas de que se puede usar tanto en frontend como en backend.
-* **su comunidad** tiene una comunidad bastante activa y grande, donde podrás preguntar dudas.
-* **asincronicidad de IO** las entradas y salidas son no se bloquean entre si gracias a su pila de eventos.
+* **Es código abierto** se puede estudiar, modificar y redistribuir, si tienes un problema, siempre puedes mirar como esta echo.
+* **Utiliza JavaScript** uno de los lenguajes más usados, a demas de que se puede usar tanto en frontend como en backend.
+* **Su comunidad** tiene una comunidad bastante activa y grande, donde podrás preguntar dudas.
+* **Asincronicidad de IO** las entradas y salidas son no se bloquean entre si gracias a su pila de eventos.
 
 ### Desventajas.
 * **Utiliza JavaScript** bueno, cualquier persona que haya programado en distintos lenguajes, podrá decirte que hay lenguajes más rápidos que otros, Javascript no es de los más rápidos
