@@ -8,17 +8,17 @@ NodeJS implementa los eventos con bucles de eventos y callbacks sobre una cola d
 El bucle de asignación de eventos es llamado al final de la ejecución de cada callback, finalizando cuando ya no existen eventos que ejecutarse.
 
 ## Ejemplos de uso por empresas.
-- [GoDaddy](https://venturebeat.com/2015/02/10/why-godaddys-nodejitsu-deal-is-great-for-node-js/)
-- [Groupon](https://engineering.groupon.com/2013/misc/i-tier-dismantling-the-monoliths/)
-- [IBM](www.ibm.com/bluemix)
-- [LinkedIn](https://venturebeat.com/2012/05/02/linkedin-ipad-app-engineering/)
-- [Microsoft](https://www.theguardian.com/technology/blog/2011/nov/09/programming-microsoft)
-- [Netflix](techblog.netflix.com/2014/11/nodejs-in-flames.html)
-- [PayPal](https://www.youtube.com/watch?v=tZWGb0HU2QM)
-- [SAP](https://en.wikipedia.org/wiki/Node.js#cite_note-sapappbuilder-20)
-- [Voxer](https://www.theregister.co.uk/2011/03/01/the_rise_and_rise_of_node_dot_js/)
-- [Walmart](https://venturebeat.com/2012/01/24/why-walmart-is-using-node-js/)
-- [Yahoo!](https://codebrahma.com/node-js-development-company//)
+[GoDaddy](https://venturebeat.com/2015/02/10/why-godaddys-nodejitsu-deal-is-great-for-node-js/), 
+[Groupon](https://engineering.groupon.com/2013/misc/i-tier-dismantling-the-monoliths/), 
+[IBM](www.ibm.com/bluemix), 
+[LinkedIn](https://venturebeat.com/2012/05/02/linkedin-ipad-app-engineering/), 
+[Microsoft](https://www.theguardian.com/technology/blog/2011/nov/09/programming-microsoft), 
+[Netflix](techblog.netflix.com/2014/11/nodejs-in-flames.html), 
+[PayPal](https://www.youtube.com/watch?v=tZWGb0HU2QM), 
+[SAP](https://en.wikipedia.org/wiki/Node.js#cite_note-sapappbuilder-20), 
+[Voxer](https://www.theregister.co.uk/2011/03/01/the_rise_and_rise_of_node_dot_js/), 
+[Walmart](https://venturebeat.com/2012/01/24/why-walmart-is-using-node-js/), 
+[Yahoo!](https://codebrahma.com/node-js-development-company//), 
 
 ### referencias
 [nodeJS about](https://nodejs.org/en/about/)
