@@ -20,6 +20,20 @@ El bucle de asignación de eventos es llamado al final de la ejecución de cada 
 [Walmart](https://venturebeat.com/2012/01/24/why-walmart-is-using-node-js/), 
 [Yahoo!](https://codebrahma.com/node-js-development-company//)
 
+## ¿Porque usar nodeJS?
+Node, como todo en la programación tiene una serie de ventajas y desventajas, veamos algunas de estas
+
+### Ventajas
+* **es código abierto** se puede estudiar, modificar y redistribuir, si tienes un problema, siempre puedes mirar como esta echo.
+* **utiliza JavaScript** uno de los lenguajes más usados, a demas de que se puede usar tanto en frontend como en backend.
+* **su comunidad** tiene una comunidad bastante activa y grande, donde podrás preguntar dudas.
+* **asincronicidad de IO** las entradas y salidas son no se bloquean entre si gracias a su pila de eventos.
+
+### Desventajas.
+* **Utiliza JavaScript** bueno, cualquier persona que haya programado en distintos lenguajes, podrá decirte que hay lenguajes más rápidos que otros, Javascript no es de los más rápidos
+* **No soporta threads** Si tu aplicación es muy grande, tienes que tener cuidado, aunque node si que soporta threads, javascript no, una vez que lances el evento, no podrás dividirlo en mas threads.
+* **Cuidado con las bases de datos relacionales** mientras nodejs se maneja muy bien con las no relacionales, por ejemplo, mongoDB, con las bases de datos relacionales, no pasa lo mismo, hay veces que su comportamiento es algo impredecible
+
 ### referencias
 [nodeJS about](https://nodejs.org/en/about/)
 [nodeJS en wikipedia](https://en.wikipedia.org/wiki/Nodejs)
