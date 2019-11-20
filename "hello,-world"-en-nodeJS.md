@@ -18,7 +18,7 @@ server.listen(port, hostname, () => {
 ```
 
 ```
-$ http://localhost:3000 && node hello_world.js
+$ xdg-open http://localhost:3000 && node hello_world.js
 ```
 
 ------
