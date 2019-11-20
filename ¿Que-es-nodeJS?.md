@@ -38,3 +38,5 @@ Node, como todo en la programación tiene una serie de ventajas y desventajas, v
 [nodeJS about](https://nodejs.org/en/about/)  
 [nodeJS en wikipedia](https://en.wikipedia.org/wiki/Nodejs)  
 [nodeJS github](https://github.com/nodejs)
+------
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Mentalidad-y-estructura-de-nodeJS)
