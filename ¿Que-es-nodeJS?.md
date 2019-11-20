@@ -18,7 +18,7 @@ El bucle de asignación de eventos es llamado al final de la ejecución de cada 
 [SAP](https://en.wikipedia.org/wiki/Node.js#cite_note-sapappbuilder-20), 
 [Voxer](https://www.theregister.co.uk/2011/03/01/the_rise_and_rise_of_node_dot_js/), 
 [Walmart](https://venturebeat.com/2012/01/24/why-walmart-is-using-node-js/), 
-[Yahoo!](https://codebrahma.com/node-js-development-company//), 
+[Yahoo!](https://codebrahma.com/node-js-development-company//)
 
 ### referencias
 [nodeJS about](https://nodejs.org/en/about/)
