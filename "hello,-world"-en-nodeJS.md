@@ -17,6 +17,10 @@ server.listen(port, hostname, () => {
 });
 ```
 
+```
+$ http://localhost:3000 && node hello_world.js
+```
+
 ------
 
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - seguir leyendo ->
