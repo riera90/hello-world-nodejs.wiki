@@ -4,9 +4,12 @@
 - Conceptos básicos de Docker y docker-compose.
 
 # Puntos a tratar
-1. ¿Que es nodeJS?
-1. ¿Porque nodeJS?
-1. ¿Porque no nodeJS?
-1. Mentalidad y estructura de nodeJS.
-1. "hello, world" en nodeJS.
-1. Instalación de un servidor web en nodeJS.
+
+1. Página principal
+1. ¿nodeJS?
+1. Mentalidad y estructura de nodeJS
+1. La pila de eventos
+1. "hello, world" en nodeJS
+1. ¿nest?
+1. Instalación de un servidor web en nodeJS
+1. Ejemplo final
