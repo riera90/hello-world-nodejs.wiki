@@ -2,11 +2,6 @@ NodeJS sirve para poder ejecutar JavaScript fuera del cliente, más específicam
 
 Originalmente diseñado para ser un entorno en tiempo de ejecución altamente escalable, asíncrono y multiplataforma, basado en ENMAScript, obviamente, orientado a eventos y basado en el motor de ChromeV8
 
-## Funcionamiento
-NodeJS implementa los eventos con bucles de eventos y callbacks sobre una cola de eventos, los cuales se le asignará un thread para si ejecución, de ahí su alta escalabilidad.
-
-El bucle de asignación de eventos es llamado al final de la ejecución de cada callback, finalizando cuando ya no existen eventos que ejecutarse.
-
 ## Ejemplos de uso por empresas.
 [GoDaddy](https://venturebeat.com/2015/02/10/why-godaddys-nodejitsu-deal-is-great-for-node-js/), 
 [Groupon](https://engineering.groupon.com/2013/misc/i-tier-dismantling-the-monoliths/), 
