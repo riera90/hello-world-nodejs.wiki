@@ -22,6 +22,11 @@ El bucle de asignación de eventos es llamado al final de la ejecución de cada 
 
 Este finalizando cuando ya no existen eventos que ejecutarse y se deje de llamar al scheduler.
 
+# referencias   
+[nodeJS github](https://github.com/nodejs)
+[node single threaded](https://medium.com/better-programming/is-node-js-really-single-threaded-7ea59bcc8d64)
+
+
 ------
 
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/Mentalidad-y-estructura-de-nodeJS) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/%22hello,-world%22-en-nodeJS)
