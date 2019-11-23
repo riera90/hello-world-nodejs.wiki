@@ -5,14 +5,13 @@
 
 # Puntos a tratar
 
-1. Página principal
-1. ¿nodeJS?
-1. Mentalidad y estructura de nodeJS
-1. La pila de eventos
-1. "hello, world" en nodeJS
-1. ¿nest?
-1. Instalación de un servidor web en nodeJS
-1. Ejemplo final
+1. ¿Qué es Node.js?
+2. Mentalidad y Estructura de Node.js
+3. La Pila de Eventos
+4. "Hello World" en Node.js
+5. Introduciendo NestJS
+6. Instalación de un Servidor Web en Node.js
+7. Más allá de MVC
 
 -----
 
