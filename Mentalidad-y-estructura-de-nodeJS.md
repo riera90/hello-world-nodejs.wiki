@@ -1,35 +1,42 @@
-# Mentalidad y arquitectura de desarrollo
-NodeJS sigue el patrón MVC (Modelo Vista Controlador), el cual consta de tres partes, como su propio nombre indica
+Node.js sigue el patrón MVC (Modelo Vista Controlador), el cual consta de tres partes, como su propio nombre indica
 
 #### Modelo
-El modelo define cómo son los datos que va a tratar nuestra aplicación, normalmente expresados en forma de clases.  
-Son las llamadas entidades que entran en juego en nuestro software.
-#### Vista
-Encargado de definir cómo se van a ver dichas entidades en nuestra aplicación, normalmente frente a un usuario, pero no obligatoriamente.
-#### Controlador
-Encargado de controlar las peticiones al sistema y de validarlas y procesarlas si fuera necesario, aquí se debe implementara toda la lógica de negocio que fuera necesaria.
 
+El modelo define cómo son los datos que va a tratar nuestra aplicación, normalmente expresados en forma de clases.
+
+Estos modelos se corresponden con las entidades que entran en juego en nuestro software y cuyos datos deben ser almacenados de alguna forma.
+
+#### Vista
+
+Encargada de definir cómo se va a mostrar la información de nuestra aplicación. Normalmente frente a un usuario, pero no obligatoriamente.
+
+#### Controlador
+
+Encargado de controlar las peticiones al sistema y de validarlas y procesarlas si fuera necesario. Hace de intermediario entre las vista y los modelos.
 
 # Estructura de un proyecto
-En node, lo recomendado es que los archivos de disponen de la siguiente manera.
-* config
-  * config.js (congiguración)
-* test
-  * setup.spec.js
-* product
-  * index.js (sin código, solo para exportar)
-  * Product.js (modelo)
-  * productController.js (controlador)
-  * product.spec.js (test)
-  * product.hbs (vista)
-* user
-  * index.js (sin código)
-  * User.js (modelo)
-  * user.spec.js
-  * user.hbs
 
-Esta manera de organizar un proyecto nos permite poder enlazar los diferentes ficheros más fácilmente, y es ampliamente usada por muchos frameworks por ejemplo, Django.
+En Node, lo recomendado es que los archivos se dispongan de la siguiente manera:
 
-------
+- config
+  - config.js (congiguración)
+- test
+  - setup.spec.js
+- product
+  - index.js (sin código, solo para exportar)
+  - product.js (modelo)
+  - product-controller.js (controlador)
+  - product.spec.js (test)
+  - product.hbs (vista)
+- user
+  - index.js (sin código)
+  - user.js (modelo)
+  - user-controller.js
+  - user.spec.js
+  - user.hbs
+
+Esta manera de organizar un proyecto nos permite poder enlazar ficheros de forma sencilla.
+
+---
 
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/%C2%BFQue-es-nodeJS%3F) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos)

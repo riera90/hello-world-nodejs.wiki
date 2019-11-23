@@ -1,6 +1,6 @@
-Node.js sirve para poder ejecutar JavaScript fuera del cliente, más específicamente en el servidor.
+Node.js es un entorno de ejecución para Javascript que sirve precisamente para poder ejecutar JavaScript fuera del navegador.
 
-Originalmente diseñado para ser un entorno en tiempo de ejecución altamente escalable, asíncrono y multiplataforma, basado en ENMAScript, obviamente, orientado a eventos y basado en el motor de ChromeV8
+Es multiplataforma, está basado en ECMAScript, permite E/S de forma asíncrona, está orientado a eventos y construido con el motor de JavaScript V8 de Chrome
 
 ## Empresas que usan Node.js en su stack tecnológico
 
@@ -25,7 +25,7 @@ Node.js, como todo en programación tiene una serie de ventajas y desventajas, v
 - **Es código abierto:** se puede estudiar, modificar y redistribuir. Si tienes un problema siempre puedes mirar como está hecho.
 - **Utiliza JavaScript:** uno de los lenguajes más utilizados. Además se puede usar tanto en frontend como en backend.
 - **Su comunidad:** es muy activa y grande. Esto siempre es un punto a favor a la hora de buscar y hacer preguntas en internet.
-- **Asincronicidad de IO:** las entradas y salidas no se bloquean entre si gracias a su pila de eventos, la cuál se explicará con más detalle más adelante
+- **Asincronicidad de IO:** las entradas y salidas no se bloquean entre si gracias a su pila de eventos, la cuál se explicará con más detalle en el siguiente apartado. Es quizá, el punto más fuerte de Node.js.
 
 ### Desventajas
 
