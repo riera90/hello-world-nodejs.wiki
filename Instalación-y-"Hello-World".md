@@ -12,7 +12,7 @@ También puedes instalar Node.js en un contenedor de Docker. Esto puede resultar
 
 # Hello World
 
-El "Hola Mundo" en Node.js tiene la siguiente forma. Dentro de un fichero `hello_world.js`:
+El "Hola Mundo" en Node.js tiene la siguiente forma:
 
 ```javascript
 const http = require("http");
@@ -31,9 +31,9 @@ server.listen(port, hostname, () => {
 });
 ```
 
-```
-xdg-open http://localhost:3000 && node hello_world.js
-```
+Si pones el código de arriba en un fichero hello_world.js verás el "Hola Mundo" en funcionamiento tras ejecutar: `xdg-open http://localhost:3000 && node hello_world.js`
+
+Puedes estudiarlo y probarlo en este mismo repositorio [aquí](https://github.com/riera90/hello-world-nodejs/tree/hello-world)
 
 # Referencias
 
