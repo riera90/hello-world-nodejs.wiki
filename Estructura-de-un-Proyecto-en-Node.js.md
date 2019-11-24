@@ -41,4 +41,4 @@ Destacar que los ficheros con extensión `.hbs` utilizan el motor de plantillas 
 
 ---
 
-[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-de-un-Servidor-Web-de-Node.js) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Introduciendo-NestJS)
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-y-%22Hello-World%22) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Introduciendo-NestJS)
