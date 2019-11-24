@@ -31,7 +31,6 @@ Node.js, como todo en programación tiene una serie de ventajas y desventajas, v
 
 - **Utiliza JavaScript:** cualquier persona que haya programado en distintos lenguajes, podrá decirte que hay lenguajes más rápidos que otros, Javascript no es uno de los más rápidos.
 - **No soporta threads:** Si tu aplicación es muy grande, hay que tener cuidado. Aunque Node si que soporta threads, Javascript no. Una vez que lances un evento, no podrás dividirlo en más threads.
-- **Cuidado con las bases de datos relacionales:** mientras nodejs se maneja muy bien con las no relacionales, por ejemplo, mongoDB, con las bases de datos relacionales, no pasa lo mismo, hay veces que su comportamiento es algo impredecible
 
 # Referencias
 
