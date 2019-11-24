@@ -37,6 +37,8 @@ En Node, lo recomendado es que los archivos se dispongan de la siguiente manera:
 
 Esta manera de organizar un proyecto nos permite poder enlazar ficheros de forma sencilla.
 
+Destacar que los ficheros con extensión `.hbs` utilizan el motor de plantillas [Handlebars](https://handlebarsjs.com/guide/)
+
 ---
 
 [<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-de-un-Servidor-Web-de-Node.js) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Introduciendo-NestJS)
