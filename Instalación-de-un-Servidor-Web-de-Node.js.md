@@ -38,7 +38,7 @@ services:
       POSTGRES_USER: username
       POSTGRES_DB: userpassword
 ```
-A demás, puedes olvidarte de levantar la base de datos, tanto en cliente como en servidor, ya que también está dockerizada.
+A demás, puedes olvidarte de levantar la base de datos, tanto en cliente como en servidor, ya que también está dockerizada. Hay que tener en cuenta que la aplicación de Nest utilizada no tiene integrada una base de datos, de manera que esta funcionalidad sería aprovechable en un futuro.
 
 Entonces la estructura del proyecto quedaría de la siguiente forma:
 ```
@@ -89,7 +89,7 @@ A continuación, se descargará la imagen base de nodejs oficial, sobre la que m
 Una vez finalizado este proceso, tendremos nuestra aplicación disponible.
  
 # Referencias
-[imagen de docker oficial de node](https://hub.docker.com/_/node/)
+[Imagen de Docker Oficial de Node](https://hub.docker.com/_/node/)
 
 ---
 
