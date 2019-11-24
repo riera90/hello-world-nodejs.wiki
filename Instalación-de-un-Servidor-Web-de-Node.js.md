@@ -1,4 +1,4 @@
-En este ejemplo se utilizará como código de aplicación el código de la rama `introducing-nestjs` de este repositorio
+En este ejemplo se utilizará como código de aplicación el código de la rama `introducing-nestjs` de este repositorio.
 
 # Docker
 
