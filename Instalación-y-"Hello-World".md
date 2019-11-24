@@ -32,7 +32,7 @@ server.listen(port, hostname, () => {
 ```
 
 ```
-node hello_world.js && xdg-open http://localhost:3000
+xdg-open http://localhost:3000 && node hello_world.js
 ```
 
 # Referencias
