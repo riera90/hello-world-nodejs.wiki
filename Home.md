@@ -10,8 +10,8 @@
 1. La Pila de Eventos
 1. Instalación y "Hello World"
 1. Estructura de un proyecto en Node.js
-1. Instalación de un Servidor Web de Node.js
 1. Introduciendo NestJS
+1. Instalación de un Servidor Web de Node.js
 
 ---
 
