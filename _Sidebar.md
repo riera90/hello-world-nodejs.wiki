@@ -7,4 +7,3 @@
 1. [Instalación de un Servidor Web de Node.js](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-de-un-Servidor-Web-de-Node.js)
 1. [Estructura de un Proyecto en Node.js](https://github.com/riera90/hello-world-nodejs/wiki/Estructura-de-un-Proyecto-en-Node.js)
 1. [Introduciendo NestJS](https://github.com/riera90/hello-world-nodejs/wiki/Introduciendo-NestJS)
-1. [Más Allá de MVC](https://github.com/riera90/hello-world-nodejs/wiki/M%C3%A1s-All%C3%A1-de-MVC)

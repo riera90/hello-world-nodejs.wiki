@@ -12,7 +12,6 @@
 1. Estructura de un proyecto en Node.js
 1. Instalación de un Servidor Web de Node.js
 1. Introduciendo NestJS
-1. Más Allá de MVC
 
 ---
 
