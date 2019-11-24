@@ -37,4 +37,4 @@ Este finalizando cuando ya no existen eventos que ejecutarse y se deje de llamar
 
 ---
 
-[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/Mentalidad-y-estructura-de-nodeJS) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/%22hello,-world%22-en-nodeJS)
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/%C2%BFQu%C3%A9-es-Node.js%3F) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-y-%22Hello-World%22)
