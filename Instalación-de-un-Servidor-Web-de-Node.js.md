@@ -84,7 +84,7 @@ $ docker-compose up
 A continuación, se descargará la imagen base de nodejs oficial, sobre la que montaremos, configuraremos y ejecutaremos nuestra aplicación.
 
 
-Una vez finalizado este proceso, tendremos nuestra aplicación disponible
+Una vez finalizado este proceso, tendremos nuestra aplicación disponible.
  
 # Referencias
 [imagen de docker oficial de node](https://hub.docker.com/_/node/)
