@@ -41,4 +41,4 @@ Node.js, como todo en programación tiene una serie de ventajas y desventajas, v
 
 ---
 
-[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Mentalidad-y-estructura-de-nodeJS)
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos)
