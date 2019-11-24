@@ -41,4 +41,4 @@ node hello_world.js && xdg-open http://localhost:3000
 
 ---
 
-[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - seguir leyendo ->
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - seguir leyendo -> (https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-de-un-Servidor-Web-de-Node.js)
