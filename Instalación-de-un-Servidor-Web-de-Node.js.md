@@ -38,7 +38,7 @@ services:
       POSTGRES_USER: username
       POSTGRES_DB: userpassword
 ```
-A demás, puedes olvidarte de levantar la base de datos, tanto en cliente como en servidor, a también está dockerizada.
+A demás, puedes olvidarte de levantar la base de datos, tanto en cliente como en servidor, ya que también está dockerizada.
 
 Entonces la estructura del proyecto quedaría de la siguiente forma:
 ```
