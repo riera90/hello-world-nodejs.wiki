@@ -41,4 +41,4 @@ Puedes estudiarlo y probarlo en este mismo repositorio [aquí](https://github.co
 
 ---
 
-[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Instalaci%C3%B3n-de-un-Servidor-Web-de-Node.js)
+[<- retroceder](https://github.com/riera90/hello-world-nodejs/wiki/La-pila-de-eventos) - [seguir leyendo ->](https://github.com/riera90/hello-world-nodejs/wiki/Estructura-de-un-Proyecto-en-Node.js)
