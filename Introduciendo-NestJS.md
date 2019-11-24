@@ -23,6 +23,10 @@ El proyecto por defecto se crea en TypeScript. A nuestro juicio es mucho mejor p
 
 Puedes ver el resultado en nuestro repositorio [aquí](https://github.com/riera90/hello-world-nodejs/tree/nestjs-new-project-scaffolding/nestjs-project)
 
+> IMPORTANTE: Si quieres probar la aplicación, además de clonar con `git clone git@github.com:riera90/hello-world-nodejs.git` si usas **SSH** o con `git clone https://github.com/riera90/hello-world-nodejs.git`, tendrás que ejecutar `yarn install` o `npm run` con node instalado en tu máquina para desplegar la aplicación.
+
+Para cambiar al estado del repositorio en el que se creó el proyecto con `nest new`, ejecuta `git checkout nestjs-new-project-scaffolding`
+
 Para arrancar la aplicación debes ejecutar `yarn run start` y visualizarla en http://localhost:3000/
 
 ## Bloques de Construcción
