@@ -1,3 +1,5 @@
+En este ejemplo se utilizará como código de aplicación el código de la rama `introducing-nestjs` de este repositorio
+
 # Docker
 
 Para el despliegue de nuestra aplicación, ya sea en producción o en desarrollo, usaremos docker, ya que nos permite trabajar sobre el mismo entorno de ejecución en todas las maquinas de desarrollo, y en todos nuestros servidores, también facilita el despliege del mismo y la tolerancia a fallos, puesto que nos permite que la aplicación se auto reinicie cuando cualquier fallo ocurra.
